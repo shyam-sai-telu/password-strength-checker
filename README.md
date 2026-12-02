@@ -32,4 +32,4 @@ password security tool. It does not check breached
 passwords or use advanced password-strength analysis.
 
 ## Author
-[Your Name]
+Shyam Sai Telu
